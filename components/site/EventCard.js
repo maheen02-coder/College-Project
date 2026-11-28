@@ -4,10 +4,11 @@ import TiltCard from "@/components/ui/TiltCard";
 import StatusBadge from "@/components/ui/StatusBadge";
 import LazyImage from "@/components/ui/LazyImage";
 import RegisterButton from "@/components/site/RegisterButton";
-import { formatDate, formatTime, pct } from "@/lib/utils";
+import { CAMPUS_TIME_ZONE, formatDate, formatTime, pct } from "@/lib/utils";
 
-const monthFmt = new Intl.DateTimeFormat("en-GB", { month: "short" });
-const dayFmt = new Intl.DateTimeFormat("en-GB", { day: "2-digit" });
+const monthFmt = new Intl.DateTimeFormat("en-GB", { timeZone: CAMPUS_TIME_ZONE, month: "short" });
+const dayFmt = new Intl.DateTimeFormat("en-GB", { timeZone: CAMPUS_TIME_ZONE, day: "2-digit" });
+const weekdayFmt = new Intl.DateTimeFormat("en-GB", { timeZone: CAMPUS_TIME_ZONE, weekday: "short" });
 
 export default function EventCard({ event, isAuthed = false, compact = false, className = "" }) {
   if (!event) return null;
@@ -39,7 +40,7 @@ export default function EventCard({ event, isAuthed = false, compact = false, cl
             <span className="text-[0.6rem] font-semibold uppercase leading-tight tracking-[0.18em] text-mist">
               {monthFmt.format(start)}
               <br />
-              {new Intl.DateTimeFormat("en-GB", { weekday: "short" }).format(start)}
+              {weekdayFmt.format(start)}
             </span>
           </div>
         </Link>

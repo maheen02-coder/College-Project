@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { CalendarDays, ChevronLeft, ChevronRight, MapPin, Trophy, UserRoundPlus } from "lucide-react";
+import { CAMPUS_TIME_ZONE, campusDateKey } from "@/lib/utils";
 
 const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 
@@ -25,23 +26,24 @@ function buildMonth(viewDate) {
 }
 
 export default function CalendarBoard({ events = [], competitions = [], recruitments = [] }) {
-  const today = new Date();
-  const [view, setView] = useState(new Date(today.getFullYear(), today.getMonth(), 1));
-  const [selected, setSelected] = useState(ymd(today));
+  const todayKey = campusDateKey();
+  const [todayYear, todayMonth] = todayKey.split("-").map(Number);
+  const [view, setView] = useState(new Date(todayYear, todayMonth - 1, 1));
+  const [selected, setSelected] = useState(todayKey);
 
   const itemsByDate = useMemo(() => {
     const map = {};
     const push = (key, item) => {
       map[key] = [...(map[key] || []), item];
     };
-    events.forEach((event) => push(ymd(event.startAt), { ...event, kind: "event" }));
-    competitions.forEach((competition) => push(ymd(competition.startAt), { ...competition, kind: "competition" }));
-    recruitments.forEach((recruitment) => push(ymd(recruitment.closesAt), { ...recruitment, kind: "recruitment" }));
+    events.forEach((event) => push(campusDateKey(event.startAt), { ...event, kind: "event" }));
+    competitions.forEach((competition) => push(campusDateKey(competition.startAt), { ...competition, kind: "competition" }));
+    recruitments.forEach((recruitment) => push(campusDateKey(recruitment.closesAt), { ...recruitment, kind: "recruitment" }));
     return map;
   }, [events, competitions, recruitments]);
 
   const days = buildMonth(view);
-  const monthLabel = view.toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+  const monthLabel = view.toLocaleDateString("en-GB", { timeZone: CAMPUS_TIME_ZONE, month: "long", year: "numeric" });
   const selectedItems = itemsByDate[selected] || [];
 
   const move = (delta) => setView(new Date(view.getFullYear(), view.getMonth() + delta, 1));
@@ -58,8 +60,8 @@ export default function CalendarBoard({ events = [], competitions = [], recruitm
             <button
               type="button"
               onClick={() => {
-                setView(new Date(today.getFullYear(), today.getMonth(), 1));
-                setSelected(ymd(today));
+                setView(new Date(todayYear, todayMonth - 1, 1));
+                setSelected(todayKey);
               }}
               className="btn btn-ghost btn-sm"
             >
@@ -83,7 +85,7 @@ export default function CalendarBoard({ events = [], competitions = [], recruitm
           {days.map((date) => {
             const key = ymd(date);
             const inMonth = date.getMonth() === view.getMonth();
-            const isToday = key === ymd(today);
+            const isToday = key === todayKey;
             const isSelected = key === selected;
             const items = itemsByDate[key] || [];
             return (
@@ -135,7 +137,12 @@ export default function CalendarBoard({ events = [], competitions = [], recruitm
 
       <div className="card p-5">
         <p className="text-[0.65rem] font-bold uppercase tracking-[0.14em] text-purple">
-          {new Date(selected).toLocaleDateString("en-GB", { weekday: "long", day: "2-digit", month: "long" })}
+          {new Date(`${selected}T00:00:00Z`).toLocaleDateString("en-GB", {
+            timeZone: CAMPUS_TIME_ZONE,
+            weekday: "long",
+            day: "2-digit",
+            month: "long",
+          })}
         </p>
         <div className="mt-3 space-y-2.5">
           {selectedItems.length ? (
