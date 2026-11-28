@@ -889,7 +889,7 @@ export async function POST(request) {
     { institute: institute._id, user: students[0]._id, type: "task", title: "Urgent task assigned", message: "Finalise the Tech Innovation Summit landing page copy by tomorrow.", link: "/dashboard/tasks" },
     { institute: institute._id, user: students[0]._id, type: "event", title: "Welcome Party is in 6 days", message: "You are registered. Check the venue and timings.", link: "/events/welcome-party-2026", read: true },
     { institute: institute._id, user: students[0]._id, type: "certificate", title: "New certificate issued", message: "Your Creative Writing Challenge runner-up certificate is ready.", link: "/dashboard/certificates" },
-    { institute: institute._id, user: students[0]._id, type: "points", title: "+10 activity points", message: "Points awarded for attending Sports Day 2026.", link: "/dashboard/points", read: true },
+    { institute: institute._id, user: students[0]._id, type: "points", title: "+10 activity points", message: "Points awarded for attending Sports Day 2026.", link: "/dashboard/activity", read: true },
     { institute: institute._id, user: students[0]._id, type: "competition", title: "Quiz Championship registration confirmed", message: "You are entered in the Inter-Society Quiz Championship.", link: "/dashboard/competitions" },
     { institute: institute._id, user: students[0]._id, type: "announcement", title: "Spring recruitment is open", message: "Two societies are accepting applications this week.", link: "/recruitment", read: true },
     { institute: institute._id, user: students[0]._id, type: "result", title: "Creative Writing Challenge results", message: "You placed runner-up. View the full leaderboard.", link: "/competitions/creative-writing-challenge" },

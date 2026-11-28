@@ -186,7 +186,7 @@ export async function POST(request) {
     type: "points",
     title: `+${awarded} activity points`,
     message: data.note || `Points awarded for ${actionLabel(data.action).toLowerCase()}.`,
-    link: "/dashboard/points",
+    link: "/dashboard/activity",
   });
 
   await logActivity({
