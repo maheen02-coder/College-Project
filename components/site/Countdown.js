@@ -14,14 +14,16 @@ function diff(target) {
 }
 
 export default function Countdown({ target, label = "Registration closes in" }) {
-  const [time, setTime] = useState(() => diff(target));
+  // Start empty so the server and client render identical markup, then tick on mount.
+  const [time, setTime] = useState(null);
 
   useEffect(() => {
+    setTime(diff(target));
     const id = setInterval(() => setTime(diff(target)), 1000);
     return () => clearInterval(id);
   }, [target]);
 
-  if (time.total <= 0) {
+  if (time && time.total <= 0) {
     return (
       <div className="rounded-xl border border-line bg-lilac/60 px-4 py-3 text-center text-sm font-semibold text-mist">
         Registration closed
@@ -30,10 +32,10 @@ export default function Countdown({ target, label = "Registration closes in" }) 
   }
 
   const cells = [
-    { value: time.days, label: "days" },
-    { value: time.hours, label: "hrs" },
-    { value: time.minutes, label: "min" },
-    { value: time.seconds, label: "sec" },
+    { value: time?.days ?? 0, label: "days" },
+    { value: time?.hours ?? 0, label: "hrs" },
+    { value: time?.minutes ?? 0, label: "min" },
+    { value: time?.seconds ?? 0, label: "sec" },
   ];
 
   return (
