@@ -5,6 +5,7 @@ import NotificationsList from "@/components/site/NotificationsList";
 import { getSessionUser } from "@/lib/auth";
 import { connectDB } from "@/lib/db";
 import Notification from "@/lib/models/Notification";
+import { notificationLink } from "@/lib/notify";
 
 export const dynamic = "force-dynamic";
 
@@ -21,7 +22,7 @@ export default async function NotificationsPage() {
     type: item.type,
     title: item.title,
     message: item.message,
-    link: item.link,
+    link: notificationLink(item.link),
     read: item.read,
     createdAt: new Date(item.createdAt).toISOString(),
   }));

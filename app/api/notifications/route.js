@@ -2,12 +2,9 @@ import { z } from "zod";
 import { connectDB } from "@/lib/db";
 import { fail, firstIssue, ok, readJson, requireUser } from "@/lib/api";
 import Notification from "@/lib/models/Notification";
+import { notificationLink } from "@/lib/notify";
 
 export const dynamic = "force-dynamic";
-
-// Older rows point at a route that was folded into the Activity page.
-const LEGACY_LINKS = { "/dashboard/points": "/dashboard/activity" };
-const resolveLink = (link) => (link && LEGACY_LINKS[link]) || link;
 
 export async function GET(request) {
   const { user, response } = await requireUser();
@@ -29,7 +26,7 @@ export async function GET(request) {
       type: item.type,
       title: item.title,
       message: item.message,
-      link: resolveLink(item.link),
+      link: notificationLink(item.link),
       read: item.read,
       createdAt: new Date(item.createdAt).toISOString(),
     })),
