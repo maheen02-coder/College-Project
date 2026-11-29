@@ -17,6 +17,8 @@ export default function IntroExperience() {
     const root = document.documentElement;
     root.classList.add("ceh-intro-lock");
     setLive(true);
+    // Play once per browser; the layout skips mounting this on repeat visits.
+    document.cookie = "ceh_intro_seen=1; path=/; max-age=31536000; samesite=lax";
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     timers.current.push(
