@@ -1,7 +1,6 @@
 import { Inter, Sora, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import CursorFx from "@/components/ui/CursorFx";
-import Spotlight from "@/components/ui/Spotlight";
+import AmbientEffects from "@/components/ui/AmbientEffects";
 import { ToastProvider } from "@/components/ui/Toast";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -41,8 +40,7 @@ export default function RootLayout({ children }) {
             <span className="right-[-8%] top-[8%] h-[360px] w-[360px] bg-[#bfdbfe] [animation-delay:-6s]" />
             <span className="bottom-[-16%] left-[22%] h-[460px] w-[460px] bg-[#ddd6fe] [animation-delay:-11s]" />
           </div>
-          <CursorFx />
-          <Spotlight />
+          <AmbientEffects />
           <div className="relative z-10">{children}</div>
         </ToastProvider>
       </body>

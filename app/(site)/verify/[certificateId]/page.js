@@ -128,7 +128,15 @@ export default async function VerifyCertificatePage({ params }) {
             <div className="space-y-4">
               <div className="card p-6 text-center">
                 <p className="text-[0.64rem] font-bold uppercase tracking-[0.14em] text-mist">Scan to verify</p>
-                {qr ? <img src={qr} alt="Verification QR code" className="mx-auto mt-3 h-44 w-44 rounded-xl" /> : null}
+                {qr ? (
+                  <img
+                    src={qr}
+                    alt="Verification QR code"
+                    loading="lazy"
+                    decoding="async"
+                    className="mx-auto mt-3 h-44 w-44 rounded-xl"
+                  />
+                ) : null}
                 <p className="mt-3 break-all font-mono text-[0.68rem] text-mist">{verifyUrl}</p>
               </div>
 
