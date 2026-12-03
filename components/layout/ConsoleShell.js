@@ -13,7 +13,6 @@ import {
   Briefcase,
   Building2,
   CalendarDays,
-  ClipboardCheck,
   ClipboardList,
   FolderOpen,
   GraduationCap,
@@ -163,7 +162,7 @@ export default function ConsoleShell({ user, institute, nav, variant = "admin", 
         </div>
         {variant === "student" ? (
           <div className="mt-2.5 flex items-center justify-between rounded-xl bg-white/80 px-2.5 py-1.5 text-[0.7rem]">
-            <span className="text-mist">Participation points</span>
+            <span className="text-mist">Participation Points</span>
             <span className="font-bold text-purple">{user.points || 0}</span>
           </div>
         ) : null}
@@ -194,7 +193,7 @@ export default function ConsoleShell({ user, institute, nav, variant = "admin", 
           className="flex items-center justify-between rounded-xl px-2.5 py-2 text-[0.78rem] font-medium text-ink-2 transition hover:bg-lavender hover:text-purple"
         >
           <span className="inline-flex items-center gap-2">
-            <ArrowUpRight size={15} /> View public site
+            <ArrowUpRight size={15} /> View Public Site
           </span>
         </Link>
         <button
@@ -202,7 +201,7 @@ export default function ConsoleShell({ user, institute, nav, variant = "admin", 
           onClick={logout}
           className="mt-0.5 flex w-full items-center gap-2 rounded-xl px-2.5 py-2 text-left text-[0.78rem] font-medium text-rose-600 transition hover:bg-rose-50"
         >
-          <LogOut size={15} /> Sign out
+          <LogOut size={15} /> Sign Out
         </button>
       </div>
     </div>
@@ -250,10 +249,10 @@ export default function ConsoleShell({ user, institute, nav, variant = "admin", 
 
             <div className="min-w-0 flex-1">
               <p className="text-[0.6rem] font-bold uppercase tracking-[0.2em] text-mist">
-                {variant === "admin" ? "Admin console" : "Student portal"}
+                {variant === "admin" ? "Admin Console" : "Student Portal"}
               </p>
               <h1 className="truncate text-[0.98rem] font-semibold text-ink">
-                {activeItem?.label || (variant === "admin" ? "Command center" : "Overview")}
+                {activeItem?.label || (variant === "admin" ? "Command Center" : "Overview")}
               </h1>
             </div>
 

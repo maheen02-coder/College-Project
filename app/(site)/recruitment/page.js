@@ -31,7 +31,7 @@ export default async function RecruitmentPage() {
       <div className="container-x space-y-10 py-10">
         {open.length ? (
           <section>
-            <h2 className="font-display text-xl font-bold text-ink">Open now</h2>
+            <h2 className="font-display text-xl font-bold text-ink">Open Now</h2>
             <div className="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {open.map((recruitment, index) => (
                 <Reveal key={recruitment.id} delay={index * 0.04}>
@@ -52,7 +52,7 @@ export default async function RecruitmentPage() {
 
         {closed.length ? (
           <section>
-            <h2 className="font-display text-lg font-bold text-ink">Recently closed</h2>
+            <h2 className="font-display text-lg font-bold text-ink">Recently Closed</h2>
             <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {closed.map((recruitment) => (
                 <RecruitmentCard key={recruitment.id} recruitment={recruitment} />

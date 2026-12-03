@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Inbox, RefreshCw, TriangleAlert } from "lucide-react";
-import { cn, initials } from "@/lib/utils";
+import { cn, initials, titleCase } from "@/lib/utils";
 import { fetchJson } from "@/components/layout/ui";
 
 const ATTENDANCE_META = {
@@ -38,7 +38,7 @@ export function EmptyState({ icon, title = "Nothing here yet", description, acti
       <span className="grid h-12 w-12 place-items-center rounded-2xl bg-lavender text-purple">
         <Icon size={20} />
       </span>
-      <p className="font-display text-[0.98rem] font-semibold text-ink">{title}</p>
+      <p className="font-display text-[0.98rem] font-semibold text-ink">{titleCase(title)}</p>
       {description ? <p className="max-w-sm text-[0.8rem] leading-relaxed text-mist">{description}</p> : null}
       {action ? <div className="mt-2 flex flex-wrap justify-center gap-2">{action}</div> : null}
     </div>
@@ -51,7 +51,7 @@ export function ErrorState({ message, onRetry, className = "" }) {
       <span className="grid h-12 w-12 place-items-center rounded-2xl bg-rose-50 text-rose-600">
         <TriangleAlert size={20} />
       </span>
-      <p className="font-display text-[0.98rem] font-semibold text-ink">Something went wrong</p>
+      <p className="font-display text-[0.98rem] font-semibold text-ink">Something Went Wrong</p>
       <p className="max-w-md text-[0.8rem] leading-relaxed text-mist">{message || "Could not load this view."}</p>
       {onRetry ? (
         <button type="button" onClick={onRetry} className="btn btn-secondary btn-sm mt-1">

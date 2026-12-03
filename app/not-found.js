@@ -17,7 +17,7 @@ export default function NotFound() {
         </div>
         <p className="mt-12 font-mono text-[0.7rem] uppercase tracking-[0.3em] text-violet-300">404 · Off campus</p>
         <h1 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-          This page isn't on the calendar.
+          This Page Isn't on the Calendar.
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-mist">
           The link may be outdated, or the event was moved. Head back to campus and find your next moment.

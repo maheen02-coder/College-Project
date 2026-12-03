@@ -122,7 +122,7 @@ export default async function EventDetailPage({ params }) {
       <div className="container-x grid gap-8 py-12 lg:grid-cols-[1.55fr_0.95fr]">
         <div className="space-y-6">
           <Reveal className="card p-6 sm:p-8">
-            <h2 className="font-display text-xl font-bold text-ink">About this event</h2>
+            <h2 className="font-display text-xl font-bold text-ink">About This Event</h2>
             <div className="mt-3 space-y-3 text-[0.9rem] leading-relaxed text-ink-2/90">
               {String(event.description || "")
                 .split("\n")
@@ -151,7 +151,7 @@ export default async function EventDetailPage({ params }) {
             {raw.rules?.length ? (
               <div className="mt-6">
                 <h3 className="flex items-center gap-2 font-display text-[0.95rem] font-bold text-ink">
-                  <ShieldCheck size={16} className="text-blue" /> Rules & guidelines
+                  <ShieldCheck size={16} className="text-blue" /> Rules & Guidelines
                 </h3>
                 <ol className="mt-3 space-y-2">
                   {raw.rules.map((rule, index) => (
@@ -176,7 +176,7 @@ export default async function EventDetailPage({ params }) {
 
           {raw.gallery?.length ? (
             <Reveal className="card p-6">
-              <h2 className="font-display text-lg font-bold text-ink">Event gallery</h2>
+              <h2 className="font-display text-lg font-bold text-ink">Event Gallery</h2>
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
                 {raw.gallery.map((image) => (
                   <LazyImage
@@ -193,7 +193,7 @@ export default async function EventDetailPage({ params }) {
 
           {galleries?.length ? (
             <Reveal className="card p-6">
-              <h2 className="font-display text-lg font-bold text-ink">Photo galleries</h2>
+              <h2 className="font-display text-lg font-bold text-ink">Photo Galleries</h2>
               <div className="mt-4 space-y-4">
                 {galleries.map((gallery) => (
                   <div key={gallery.id} className="rounded-xl border border-line p-3">
@@ -342,7 +342,7 @@ export default async function EventDetailPage({ params }) {
       {related.length ? (
         <section className="section border-t border-line bg-lavender/50">
           <div className="container-x">
-            <h2 className="font-display text-2xl font-bold text-ink">You may also like</h2>
+            <h2 className="font-display text-2xl font-bold text-ink">You May Also Like</h2>
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((item) => (
                 <EventCard key={item.id} event={item} isAuthed={Boolean(user)} compact />

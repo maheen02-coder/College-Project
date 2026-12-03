@@ -879,7 +879,7 @@ function TemplatesTab({ templates, loading, error, onChanged }) {
             <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-lilac text-purple">
               <FileText size={22} />
             </span>
-            <h3 className="mt-3 text-[0.95rem] font-semibold text-ink">No templates yet</h3>
+            <h3 className="mt-3 text-[0.95rem] font-semibold text-ink">No Templates Yet</h3>
             <p className="mx-auto mt-1 max-w-sm text-[0.8rem] leading-relaxed text-mist">
               Create your first template to control the title, citation line and signatures used on certificate documents.
             </p>

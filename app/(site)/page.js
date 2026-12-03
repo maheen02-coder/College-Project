@@ -154,8 +154,8 @@ export default async function HomePage() {
             <div className="relative overflow-hidden rounded-[1.8rem] border border-line bg-gradient-to-br from-[#f6f2ff] via-white to-[#eef4ff] p-6 sm:p-10">
               <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
                 <div>
-                  <p className="eyebrow">Recruitment open</p>
-                  <h2 className="mt-2 font-display text-2xl font-bold text-ink sm:text-3xl">Join a society team</h2>
+                  <p className="eyebrow">Recruitment Open</p>
+                  <h2 className="mt-2 font-display text-2xl font-bold text-ink sm:text-3xl">Join a Society Team</h2>
                   <p className="mt-2 max-w-lg text-sm leading-relaxed text-mist">
                     Apply to active openings — answer the form, upload your portfolio and track your application
                     all the way to interview.
@@ -202,7 +202,7 @@ export default async function HomePage() {
             <div className="flex items-center justify-between">
               <div>
                 <p className="eyebrow">Recognition</p>
-                <h2 className="mt-2 font-display text-2xl font-bold text-ink">Campus leaderboard</h2>
+                <h2 className="mt-2 font-display text-2xl font-bold text-ink">Campus Leaderboard</h2>
               </div>
               <span className="grid h-11 w-11 place-items-center rounded-xl bg-amber/10 text-amber">
                 <Crown size={20} />

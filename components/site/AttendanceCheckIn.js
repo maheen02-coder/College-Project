@@ -63,7 +63,7 @@ export default function AttendanceCheckIn({ token, event }) {
       className="card mx-auto w-full max-w-xl overflow-hidden"
     >
       <div className="border-b border-line bg-gradient-to-r from-lavender via-white to-white px-6 py-5 sm:px-8">
-        <p className="eyebrow">QR attendance</p>
+        <p className="eyebrow">QR Attendance</p>
         <h1 className="mt-2 text-xl font-semibold text-ink sm:text-2xl">{event.title}</h1>
         <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-[0.8rem] text-mist">
           <span className="inline-flex items-center gap-1.5">

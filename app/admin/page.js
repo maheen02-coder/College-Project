@@ -129,9 +129,9 @@ export default async function AdminOverviewPage() {
         <div className="pointer-events-none absolute -bottom-24 right-24 h-56 w-56 rounded-full bg-blue-200/30 blur-3xl" />
         <div className="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <p className="eyebrow">Command center</p>
+            <p className="eyebrow">Command Center</p>
             <h1 className="mt-2 font-display text-[1.6rem] font-bold tracking-tight text-ink sm:text-[1.9rem]">
-              Welcome back, {user.name.split(" ")[0]}.
+              Welcome Back, {user.name.split(" ")[0]}.
             </h1>
             <p className="mt-1.5 max-w-xl text-[0.84rem] leading-relaxed text-mist">
               {pendingVerification > 0 || pendingApps > 0
@@ -184,7 +184,7 @@ export default async function AdminOverviewPage() {
         <section className="card overflow-hidden">
           <div className="flex items-center justify-between border-b border-line px-5 py-4">
             <div>
-              <h3 className="text-[0.95rem] font-semibold text-ink">Recent events</h3>
+              <h3 className="text-[0.95rem] font-semibold text-ink">Recent Events</h3>
               <p className="mt-0.5 text-[0.74rem] text-mist">Latest activities on the campus calendar.</p>
             </div>
             {can("manage_events") ? (
@@ -229,7 +229,7 @@ export default async function AdminOverviewPage() {
         <div className="space-y-5">
           <section className="card p-5">
             <div className="flex items-center justify-between">
-              <h3 className="text-[0.95rem] font-semibold text-ink">Upcoming next</h3>
+              <h3 className="text-[0.95rem] font-semibold text-ink">Upcoming Next</h3>
               <CalendarDays size={16} className="text-mist" />
             </div>
             <div className="mt-3 space-y-2.5">
@@ -250,7 +250,7 @@ export default async function AdminOverviewPage() {
 
           <section className="card p-5">
             <div className="flex items-center justify-between">
-              <h3 className="text-[0.95rem] font-semibold text-ink">Recruitment funnel</h3>
+              <h3 className="text-[0.95rem] font-semibold text-ink">Recruitment Funnel</h3>
               <UserCheck size={16} className="text-mist" />
             </div>
             <div className="mt-3 space-y-2">
@@ -278,7 +278,7 @@ export default async function AdminOverviewPage() {
         <section className="card overflow-hidden xl:col-span-2">
           <div className="flex items-center justify-between border-b border-line px-5 py-4">
             <div>
-              <h3 className="text-[0.95rem] font-semibold text-ink">Applications needing attention</h3>
+              <h3 className="text-[0.95rem] font-semibold text-ink">Applications Needing Attention</h3>
               <p className="mt-0.5 text-[0.74rem] text-mist">Submitted and under-review entries, newest first.</p>
             </div>
             {can("review_applications") ? (
@@ -312,7 +312,7 @@ export default async function AdminOverviewPage() {
         <div className="space-y-5">
           <section className="card p-5">
             <div className="flex items-center justify-between">
-              <h3 className="text-[0.95rem] font-semibold text-ink">Top students</h3>
+              <h3 className="text-[0.95rem] font-semibold text-ink">Top Students</h3>
               <Trophy size={16} className="text-amber-500" />
             </div>
             <div className="mt-3 space-y-2">
@@ -335,7 +335,7 @@ export default async function AdminOverviewPage() {
 
           <section className="card p-5">
             <div className="flex items-center justify-between">
-              <h3 className="text-[0.95rem] font-semibold text-ink">Verification queue</h3>
+              <h3 className="text-[0.95rem] font-semibold text-ink">Verification Queue</h3>
               <ShieldCheck size={16} className="text-emerald-600" />
             </div>
             <div className="mt-3 space-y-2">
@@ -365,7 +365,7 @@ export default async function AdminOverviewPage() {
       <div className="grid gap-5 lg:grid-cols-2">
         <section className="card overflow-hidden">
           <div className="flex items-center justify-between border-b border-line px-5 py-4">
-            <h3 className="text-[0.95rem] font-semibold text-ink">Latest announcements</h3>
+            <h3 className="text-[0.95rem] font-semibold text-ink">Latest Announcements</h3>
             {can("manage_announcements") ? (
               <Link href="/admin/announcements" className="text-[0.74rem] font-semibold text-purple hover:underline">Manage</Link>
             ) : null}
@@ -386,7 +386,7 @@ export default async function AdminOverviewPage() {
         </section>
 
         <section className="card p-5">
-          <h3 className="text-[0.95rem] font-semibold text-ink">Operational pulse</h3>
+          <h3 className="text-[0.95rem] font-semibold text-ink">Operational Pulse</h3>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <div className="rounded-xl border border-line bg-ivory/60 px-3.5 py-3">
               <p className="text-[0.64rem] font-semibold uppercase tracking-[0.12em] text-mist">Attendance rate</p>

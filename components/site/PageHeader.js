@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
+import { titleCase } from "@/lib/utils";
 
 export default function PageHeader({ eyebrow, title, description, breadcrumb = [], children, tone = "lavender" }) {
   return (
@@ -23,20 +24,20 @@ export default function PageHeader({ eyebrow, title, description, breadcrumb = [
                 <ChevronRight size={12} className="text-line" />
                 {crumb.href ? (
                   <Link href={crumb.href} className="transition hover:text-purple">
-                    {crumb.label}
+                    {titleCase(crumb.label)}
                   </Link>
                 ) : (
-                  <span className="text-ink-2">{crumb.label}</span>
+                  <span className="text-ink-2">{titleCase(crumb.label)}</span>
                 )}
               </span>
             ))}
           </nav>
         ) : null}
-        {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
+        {eyebrow ? <p className="eyebrow">{titleCase(eyebrow)}</p> : null}
         <div className="mt-2 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">
             <h1 className="text-balance font-display text-3xl font-bold tracking-tight text-ink sm:text-[2.6rem]">
-              {title}
+              {titleCase(title)}
             </h1>
             {description ? (
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-mist sm:text-[0.92rem]">{description}</p>

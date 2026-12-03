@@ -6,7 +6,7 @@ import { GraduationCap, School, Sparkles } from "lucide-react";
 const OPEN_MS = 5800;
 const DONE_MS = 7050;
 
-const INTRO_NAMES = ["Maheen Abrar", "Esha Shahid", "Alina Ahmad"];
+const INTRO_NAMES = ["Maheen Abrar", "Esha Shahid", "Fiza Fatima"];
 
 export default function IntroExperience() {
   const [state, setState] = useState("intro");
@@ -86,6 +86,12 @@ export default function IntroExperience() {
             </p>
           ))}
         </div>
+
+        <p className="intro-guide">
+          <span>Under the Guidance of</span>
+          <strong>Sir Kashif Bhatti</strong>
+        </p>
+
         <span className="intro-divider" aria-hidden="true" />
 
         <div className="intro-meta">

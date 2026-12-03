@@ -42,19 +42,19 @@ const SOCIALS = [
 ];
 
 const EXPLORE = [
-  { href: "/events", label: "Campus events" },
-  { href: "/societies", label: "Societies & clubs" },
+  { href: "/events", label: "Campus Events" },
+  { href: "/societies", label: "Societies & Clubs" },
   { href: "/competitions", label: "Competitions" },
-  { href: "/calendar", label: "Campus calendar" },
-  { href: "/updates", label: "Updates feed" },
+  { href: "/calendar", label: "Campus Calendar" },
+  { href: "/updates", label: "Updates Feed" },
 ];
 
 const STUDENTS = [
-  { href: "/dashboard", label: "Student dashboard" },
-  { href: "/recruitment", label: "Society recruitment" },
-  { href: "/dashboard/groups", label: "Society groups" },
-  { href: "/dashboard/certificates", label: "My certificates" },
-  { href: "/verify", label: "Verify a certificate" },
+  { href: "/dashboard", label: "Student Dashboard" },
+  { href: "/recruitment", label: "Society Recruitment" },
+  { href: "/dashboard/groups", label: "Society Groups" },
+  { href: "/dashboard/certificates", label: "My Certificates" },
+  { href: "/verify", label: "Verify a Certificate" },
 ];
 
 export default function Footer({ institute }) {
@@ -66,9 +66,9 @@ export default function Footer({ institute }) {
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-30 [background-image:radial-gradient(rgba(255,255,255,0.35)_1px,transparent_1px)] [background-size:26px_26px]" />
         <div className="container-x relative flex flex-col items-start justify-between gap-6 py-12 md:flex-row md:items-center">
           <div className="max-w-xl">
-            <p className="eyebrow text-violet-200">Your campus, connected</p>
+            <p className="eyebrow text-violet-200">Your Campus, Connected</p>
             <h2 className="mt-2 text-2xl font-bold text-white md:text-3xl">
-              One hub for every KIPS moment.
+              One Hub for Every KIPS Moment.
             </h2>
             <p className="mt-2 max-w-md text-sm leading-relaxed text-violet-100/85">
               Join societies, apply to recruitment drives, compete, chat with your team and collect verified certificates — all in one place.
@@ -127,7 +127,7 @@ export default function Footer({ institute }) {
         </div>
 
         <div>
-          <p className="text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-mist">For students</p>
+          <p className="text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-mist">For Students</p>
           <ul className="mt-4 space-y-2.5">
             {STUDENTS.map((item) => (
               <li key={item.href}>
@@ -140,7 +140,7 @@ export default function Footer({ institute }) {
         </div>
 
         <div>
-          <p className="text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-mist">Campus office</p>
+          <p className="text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-mist">Campus Office</p>
           <ul className="mt-4 space-y-3 text-[0.82rem] text-ink-2">
             <li className="flex items-start gap-2.5">
               <MapPin size={15} className="mt-0.5 shrink-0 text-purple" />
@@ -156,7 +156,7 @@ export default function Footer({ institute }) {
             </li>
           </ul>
           <Link href="/about" className="mt-5 inline-flex items-center gap-1.5 text-[0.78rem] font-semibold text-purple hover:gap-2.5 transition-all">
-            About the campus hub <ArrowUpRight size={13} />
+            About the Campus Hub <ArrowUpRight size={13} />
           </Link>
         </div>
       </div>

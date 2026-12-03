@@ -289,7 +289,7 @@ export default function AdminResultsPage() {
           <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-lilac text-purple">
             <Trophy size={24} />
           </span>
-          <h3 className="mt-3 text-[0.95rem] font-semibold text-ink">No competition selected</h3>
+          <h3 className="mt-3 text-[0.95rem] font-semibold text-ink">No Competition Selected</h3>
           <p className="mx-auto mt-1 max-w-md text-[0.8rem] leading-relaxed text-mist">
             Pick a competition above to edit scores, change positions and control whether results are visible to students.
           </p>

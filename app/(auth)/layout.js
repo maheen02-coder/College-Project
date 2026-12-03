@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, BadgeCheck, CalendarDays, ShieldCheck, Sparkles, Trophy } from "lucide-react";
+import { ArrowLeft, BadgeCheck, CalendarDays, ShieldCheck, Trophy } from "lucide-react";
 import Brand from "@/components/ui/Brand";
 import { getInstitute } from "@/lib/queries";
 
@@ -28,11 +28,11 @@ export default async function AuthLayout({ children }) {
 
           <p className="eyebrow mt-14">KIPS College · Campus Event Hub</p>
           <h1 className="mt-4 max-w-xl text-balance font-display text-[2.8rem] font-bold leading-[1.05] tracking-tight text-ink">
-            Your campus.
+            Your Campus.
             <br />
-            Your events.
+            Your Events.
             <br />
-            <span className="heading-gradient">Your record.</span>
+            <span className="heading-gradient">Your Record.</span>
           </h1>
           <p className="mt-5 max-w-md text-[0.92rem] leading-relaxed text-mist">
             One account for every event, society, competition and certificate across campus — with a verified

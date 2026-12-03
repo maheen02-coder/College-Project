@@ -142,17 +142,17 @@ export default function HeroHome({ nextEvent, stats = {}, openCompetitions = 0 }
           </motion.span>
 
           <h1
-            aria-label="Your campus life, beautifully connected."
+            aria-label="Your Campus Life, Beautifully Connected."
             className="mt-5 text-balance font-display text-[2.6rem] font-bold leading-[1.06] tracking-tight text-ink sm:text-[3.4rem]"
           >
             {reduced ? (
-              <span className="block">Your campus life,</span>
+              <span className="block">Your Campus Life,</span>
             ) : (
-              <SplitHeading text="Your campus life," ready={ready} delay={0.14} />
+              <SplitHeading text="Your Campus Life," ready={ready} delay={0.14} />
             )}
             {reduced ? (
               <span aria-hidden="true" className="heading-gradient hero-accent block">
-                beautifully connected.
+                Beautifully Connected.
               </span>
             ) : (
               <motion.span
@@ -162,7 +162,7 @@ export default function HeroHome({ nextEvent, stats = {}, openCompetitions = 0 }
                 animate={ready ? { opacity: 1, y: 0, clipPath: "inset(0 0% 0 0)" } : {}}
                 transition={{ duration: 0.95, delay: 0.5, ease: EASE }}
               >
-                beautifully connected.
+                Beautifully Connected.
               </motion.span>
             )}
           </h1>

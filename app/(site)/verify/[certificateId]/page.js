@@ -162,7 +162,7 @@ export default async function VerifyCertificatePage({ params }) {
             <span className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-rose/10 text-rose">
               <ShieldX size={28} />
             </span>
-            <h2 className="mt-4 font-display text-xl font-bold text-ink">No certificate matches this ID</h2>
+            <h2 className="mt-4 font-display text-xl font-bold text-ink">No Certificate Matches This ID</h2>
             <p className="mt-2 text-sm leading-relaxed text-mist">
               Double-check the ID printed on the certificate (<span className="font-mono">KIPS-CERT-XXXXXX</span>) or scan its QR code.
               If it still fails, the certificate may be invalid.

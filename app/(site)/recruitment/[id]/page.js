@@ -85,7 +85,7 @@ export default async function RecruitmentDetailPage({ params }) {
           {recruitment.instructions ? (
             <div className="card p-6">
               <h2 className="flex items-center gap-2 font-display text-lg font-bold text-ink">
-                <Info size={17} className="text-blue" /> Before you apply
+                <Info size={17} className="text-blue" /> Before You Apply
               </h2>
               <p className="mt-2 whitespace-pre-line text-[0.87rem] leading-relaxed text-ink-2/90">{recruitment.instructions}</p>
             </div>
@@ -93,7 +93,7 @@ export default async function RecruitmentDetailPage({ params }) {
 
           {recruitment.rounds?.length ? (
             <div className="card p-6">
-              <h2 className="font-display text-lg font-bold text-ink">Selection process</h2>
+              <h2 className="font-display text-lg font-bold text-ink">Selection Process</h2>
               <ol className="mt-4 space-y-3">
                 {recruitment.rounds.map((round, index) => (
                   <li key={round.key || round.name || index} className="flex items-start gap-3">
@@ -115,7 +115,7 @@ export default async function RecruitmentDetailPage({ params }) {
 
           <div className="card p-6 sm:p-8">
             <h2 className="flex items-center gap-2 font-display text-lg font-bold text-ink">
-              <ClipboardList size={18} className="text-purple" /> Application form
+              <ClipboardList size={18} className="text-purple" /> Application Form
             </h2>
             <p className="mt-1 text-[0.78rem] text-mist">
               Your answers are submitted securely to {recruitment.society?.name || "the society"} leadership.

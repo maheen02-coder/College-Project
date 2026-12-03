@@ -296,7 +296,7 @@ export default function AdminAttendancePage() {
           <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-lilac text-purple">
             <ScanLine size={24} />
           </span>
-          <h3 className="mt-3 text-[0.95rem] font-semibold text-ink">Select an event to start</h3>
+          <h3 className="mt-3 text-[0.95rem] font-semibold text-ink">Select an Event to Start</h3>
           <p className="mx-auto mt-1 max-w-md text-[0.8rem] leading-relaxed text-mist">
             The register lists every active registration with its attendance state. You can also generate a QR code so
             students check themselves in.

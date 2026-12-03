@@ -84,7 +84,7 @@ export default async function SocietyDetailPage({ params }) {
       <div className="container-x grid gap-8 py-12 lg:grid-cols-[1.55fr_0.95fr]">
         <div className="space-y-6">
           <Reveal className="card p-6 sm:p-8">
-            <h2 className="font-display text-xl font-bold text-ink">About the society</h2>
+            <h2 className="font-display text-xl font-bold text-ink">About the Society</h2>
             <div className="mt-3 space-y-3 text-[0.9rem] leading-relaxed text-ink-2/90">
               {String(society.description || "")
                 .split("\n")
@@ -141,7 +141,7 @@ export default async function SocietyDetailPage({ params }) {
           {events.length ? (
             <div>
               <div className="mb-4 flex items-center justify-between">
-                <h2 className="font-display text-lg font-bold text-ink">Upcoming events</h2>
+                <h2 className="font-display text-lg font-bold text-ink">Upcoming Events</h2>
                 <Link href={`/events?society=${society.slug}`} className="text-[0.78rem] font-semibold text-purple">
                   View all
                 </Link>
@@ -172,7 +172,7 @@ export default async function SocietyDetailPage({ params }) {
 
           {gallery.length ? (
             <Reveal className="card p-6">
-              <h2 className="font-display text-lg font-bold text-ink">Society gallery</h2>
+              <h2 className="font-display text-lg font-bold text-ink">Society Gallery</h2>
               <div className="mt-4 grid gap-3 sm:grid-cols-3">
                 {gallery.map((item) =>
                   (item.images?.length ? item.images.slice(0, 2) : [item.cover]).filter(Boolean).map((image) => (

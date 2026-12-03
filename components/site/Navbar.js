@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import Brand from "@/components/ui/Brand";
 import Magnetic from "@/components/ui/Magnetic";
-import { cn, initials, timeAgo } from "@/lib/utils";
+import { cn, dashboardPathFor, initials, timeAgo } from "@/lib/utils";
 
 const LINKS = [
   { href: "/", label: "Home" },
@@ -31,11 +31,6 @@ const LINKS = [
   { href: "/calendar", label: "Calendar" },
   { href: "/about", label: "About" },
 ];
-
-function dashboardFor(role) {
-  if (role === "admin" || role === "superadmin") return "/admin";
-  return "/dashboard";
-}
 
 export default function Navbar({ user, institute }) {
   const pathname = usePathname();
@@ -235,11 +230,11 @@ export default function Navbar({ user, institute }) {
                         <p className="truncate text-[0.7rem] text-mist">{user.email}</p>
                       </div>
                       <div className="my-1 h-px bg-line" />
-                      <Link href={dashboardFor(user.role)} className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[0.8rem] font-medium text-ink-2 transition hover:bg-lavender hover:text-purple">
-                        <LayoutDashboard size={15} /> {user.role === "student" ? "Student dashboard" : "Admin console"}
+                      <Link href={dashboardPathFor(user.role)} className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[0.8rem] font-medium text-ink-2 transition hover:bg-lavender hover:text-purple">
+                        <LayoutDashboard size={15} /> {user.role === "student" ? "Student Dashboard" : "Admin Console"}
                       </Link>
                       <Link href="/dashboard/profile" className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[0.8rem] font-medium text-ink-2 transition hover:bg-lavender hover:text-purple">
-                        <UserRound size={15} /> Profile & academics
+                        <UserRound size={15} /> Profile & Academics
                       </Link>
                       <Link href="/notifications" className="flex items-center gap-2.5 rounded-xl px-3 py-2 text-[0.8rem] font-medium text-ink-2 transition hover:bg-lavender hover:text-purple">
                         <Bell size={15} /> Notifications
@@ -250,7 +245,7 @@ export default function Navbar({ user, institute }) {
                         onClick={logout}
                         className="flex w-full items-center gap-2.5 rounded-xl px-3 py-2 text-left text-[0.8rem] font-medium text-rose-600 transition hover:bg-rose-50"
                       >
-                        <LogOut size={15} /> Sign out
+                        <LogOut size={15} /> Sign Out
                       </button>
                     </motion.div>
                   ) : null}
@@ -260,7 +255,7 @@ export default function Navbar({ user, institute }) {
           ) : (
             <>
               <Link href="/login" className="hidden rounded-full px-3.5 py-2 text-[0.8rem] font-semibold text-ink-2 transition hover:text-purple sm:block">
-                Sign in
+                Sign In
               </Link>
               <Magnetic strength={0.2}>
                 <Link href="/signup" className="btn btn-primary btn-sm">
@@ -304,20 +299,20 @@ export default function Navbar({ user, institute }) {
                 </Link>
               ))}
               <Link href="/verify" className="flex items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-medium text-ink-2 hover:bg-lavender/60">
-                <ShieldCheck size={15} /> Verify a certificate
+                <ShieldCheck size={15} /> Verify a Certificate
               </Link>
               {!user ? (
                 <div className="mt-2 grid grid-cols-2 gap-2">
                   <Link href="/login" className="btn btn-ghost btn-sm justify-center">
-                    Sign in
+                    Sign In
                   </Link>
                   <Link href="/signup" className="btn btn-primary btn-sm justify-center">
                     Join KIPS
                   </Link>
                 </div>
               ) : (
-                <Link href={dashboardFor(user.role)} className="mt-2 btn btn-secondary btn-sm justify-center">
-                  <CalendarDays size={14} /> Open dashboard
+                <Link href={dashboardPathFor(user.role)} className="mt-2 btn btn-secondary btn-sm justify-center">
+                  <CalendarDays size={14} /> Open Dashboard
                 </Link>
               )}
             </div>

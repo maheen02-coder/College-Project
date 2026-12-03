@@ -117,7 +117,7 @@ export default async function CompetitionDetailPage({ params }) {
       <div className="container-x grid gap-8 py-12 lg:grid-cols-[1.55fr_0.95fr]">
         <div className="space-y-6">
           <Reveal className="card p-6 sm:p-8">
-            <h2 className="font-display text-xl font-bold text-ink">About the competition</h2>
+            <h2 className="font-display text-xl font-bold text-ink">About the Competition</h2>
             <div className="mt-3 space-y-3 text-[0.9rem] leading-relaxed text-ink-2/90">
               {String(competition.description || "")
                 .split("\n")
@@ -249,7 +249,7 @@ export default async function CompetitionDetailPage({ params }) {
       {related.length ? (
         <section className="section border-t border-line bg-lavender/50">
           <div className="container-x">
-            <h2 className="font-display text-2xl font-bold text-ink">More competitions</h2>
+            <h2 className="font-display text-2xl font-bold text-ink">More Competitions</h2>
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((item) => (
                 <CompetitionCard key={item.id} competition={item} />

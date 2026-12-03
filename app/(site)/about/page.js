@@ -65,9 +65,9 @@ export default async function AboutPage() {
       <section className="section">
         <div className="container-x grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-center">
           <Reveal>
-            <p className="eyebrow">Why we built this</p>
+            <p className="eyebrow">Why We Built This</p>
             <h2 className="mt-3 text-balance font-display text-3xl font-bold tracking-tight text-ink sm:text-[2.3rem]">
-              One record of everything students do
+              One Record of Everything Students Do
             </h2>
             <div className="mt-4 space-y-3 text-[0.9rem] leading-relaxed text-mist">
               <p>
@@ -125,7 +125,7 @@ export default async function AboutPage() {
         <div className="container-x grid gap-8 lg:grid-cols-2">
           <div className="card p-7">
             <p className="eyebrow">Recognition</p>
-            <h2 className="mt-2 font-display text-2xl font-bold text-ink">How campus points work</h2>
+            <h2 className="mt-2 font-display text-2xl font-bold text-ink">How Campus Points Work</h2>
             <p className="mt-2 text-sm leading-relaxed text-mist">
               Points are awarded automatically for verified participation. They feed the campus leaderboard and
               help societies recognise active members.
@@ -145,7 +145,7 @@ export default async function AboutPage() {
 
           <div className="card p-7">
             <p className="eyebrow">Administration</p>
-            <h2 className="mt-2 font-display text-2xl font-bold text-ink">Roles with real boundaries</h2>
+            <h2 className="mt-2 font-display text-2xl font-bold text-ink">Roles with Real Boundaries</h2>
             <p className="mt-2 text-sm leading-relaxed text-mist">
               Every admin gets a scoped role. Permissions are enforced on the server for each action, not just
               hidden in the UI.
@@ -167,9 +167,9 @@ export default async function AboutPage() {
           <div className="relative overflow-hidden rounded-[1.8rem] border border-line bg-gradient-to-br from-[#f6f2ff] via-white to-[#eef4ff] p-8 sm:p-12">
             <div className="grid gap-8 sm:grid-cols-[1.2fr_0.8fr] sm:items-center">
               <div>
-                <p className="eyebrow">Get started</p>
+                <p className="eyebrow">Get Started</p>
                 <h2 className="mt-2 font-display text-2xl font-bold text-ink sm:text-3xl">
-                  Your next campus moment is waiting
+                  Your Next Campus Moment Is Waiting
                 </h2>
                 <p className="mt-2 max-w-xl text-sm leading-relaxed text-mist">
                   Create your student account, get verified by the campus office, and unlock events,

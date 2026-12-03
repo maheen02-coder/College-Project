@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { ArrowRight, Eye, EyeOff, Loader2, ShieldCheck } from "lucide-react";
+import { Eye, EyeOff, Loader2, ShieldCheck } from "lucide-react";
 import { CLASS_YEARS, DEPARTMENTS } from "@/lib/constants";
 
 const INITIAL = {
@@ -79,8 +79,8 @@ export default function SignupForm() {
 
   return (
     <div className="card p-7 sm:p-8">
-      <p className="eyebrow">Student registration</p>
-      <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-ink">Create your account</h2>
+      <p className="eyebrow">Student Registration</p>
+      <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-ink">Create Your Account</h2>
       <p className="mt-1.5 text-[0.84rem] text-mist">
         Your academic details are verified once by the campus office, then locked.
       </p>

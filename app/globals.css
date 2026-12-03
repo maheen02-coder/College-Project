@@ -908,6 +908,35 @@ html.ceh-intro-lock body {
   animation-delay: 3.52s, 3.66s;
 }
 
+.intro-guide {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.15rem 0.5rem;
+  margin-top: 0.85rem;
+  font-size: clamp(0.6rem, 1.4vw, 0.72rem);
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(221, 215, 254, 0.6);
+  animation: cehIntroUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) 4.06s both;
+}
+
+.intro-guide strong {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(0.86rem, 1.9vw, 1.04rem);
+  letter-spacing: 0.035em;
+  text-transform: none;
+  background: linear-gradient(100deg, #ffffff, #ddd6fe 45%, #bfdbfe 80%, #ffffff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .intro-divider {
   position: relative;
   z-index: 1;
@@ -1199,6 +1228,11 @@ html.ceh-intro-lock body {
     margin-top: 0.9rem;
   }
 
+  .intro-guide {
+    margin-top: 0.55rem;
+    letter-spacing: 0.1em;
+  }
+
   .intro-name {
     font-size: clamp(2rem, 6vw, 3.2rem);
   }
@@ -1231,6 +1265,7 @@ html.ceh-intro-lock body {
   .ceh-intro .intro-eyebrow,
   .ceh-intro .intro-made,
   .ceh-intro .intro-name,
+  .ceh-intro .intro-guide,
   .ceh-intro .intro-divider,
   .ceh-intro .intro-chip,
   .ceh-intro .intro-tagline,

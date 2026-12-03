@@ -13,9 +13,9 @@ export const metadata = {
 };
 
 const STEPS = [
-  { icon: QrCode, title: "Find the certificate ID", body: "Every PDF certificate carries a unique ID and QR code in its footer." },
-  { icon: Fingerprint, title: "Scan or enter the ID", body: "Scan the QR with your phone camera, or type the ID exactly as printed." },
-  { icon: ShieldCheck, title: "Read the verified record", body: "Recipient, award, activity and issue date are pulled live from the campus ledger." },
+  { icon: QrCode, title: "Find the Certificate ID", body: "Every PDF certificate carries a unique ID and QR code in its footer." },
+  { icon: Fingerprint, title: "Scan or Enter the ID", body: "Scan the QR with your phone camera, or type the ID exactly as printed." },
+  { icon: ShieldCheck, title: "Read the Verified Record", body: "Recipient, award, activity and issue date are pulled live from the campus ledger." },
 ];
 
 export default async function VerifyPage() {

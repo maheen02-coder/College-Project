@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Eye, EyeOff, Loader2, Lock, Mail } from "lucide-react";
+import { dashboardPathFor } from "@/lib/utils";
 
 const DEMOS = [
   { role: "Student", email: "demo@kips.edu.pk", password: "Student@123" },
@@ -12,11 +13,6 @@ const DEMOS = [
   { role: "Events", email: "events@kips.edu.pk", password: "Admin@123" },
   { role: "Societies", email: "societies@kips.edu.pk", password: "Admin@123" },
 ];
-
-function dashboardFor(role) {
-  if (role === "admin" || role === "superadmin") return "/admin";
-  return "/dashboard";
-}
 
 export default function LoginForm({ next = "" }) {
   const router = useRouter();
@@ -41,7 +37,7 @@ export default function LoginForm({ next = "" }) {
         setError(data.error || "Could not sign you in.");
         return;
       }
-      const target = next && next.startsWith("/") ? next : dashboardFor(data.user.role);
+      const target = next && next.startsWith("/") ? next : dashboardPathFor(data.user.role);
       router.replace(target);
       router.refresh();
     } catch {
@@ -53,8 +49,8 @@ export default function LoginForm({ next = "" }) {
 
   return (
     <div className="card p-7 sm:p-8">
-      <p className="eyebrow">Student & staff access</p>
-      <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-ink">Welcome back</h2>
+      <p className="eyebrow">Student & Staff Access</p>
+      <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-ink">Welcome Back</h2>
       <p className="mt-1.5 text-[0.84rem] text-mist">Sign in to manage your events, entries and certificates.</p>
 
       <form onSubmit={submit} className="mt-7 space-y-4">

@@ -18,7 +18,7 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { cn, titleCase } from "@/lib/utils";
 
 const TILE_ICONS = {
   students: Users,
@@ -36,8 +36,8 @@ export function ConsoleHeading({ eyebrow, title, description, actions }) {
   return (
     <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
       <div>
-        {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
-        <h2 className="mt-1.5 font-display text-2xl font-bold tracking-tight text-ink sm:text-[1.7rem]">{title}</h2>
+        {eyebrow ? <p className="eyebrow">{titleCase(eyebrow)}</p> : null}
+        <h2 className="mt-1.5 font-display text-2xl font-bold tracking-tight text-ink sm:text-[1.7rem]">{titleCase(title)}</h2>
         {description ? <p className="mt-1.5 max-w-2xl text-[0.84rem] leading-relaxed text-mist">{description}</p> : null}
       </div>
       {actions ? <div className="flex flex-wrap items-center gap-2.5">{actions}</div> : null}
@@ -51,7 +51,7 @@ export function Panel({ title, description, actions, children, className = "", b
       {title || actions ? (
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-5 py-4">
           <div>
-            {title ? <h3 className="text-[0.95rem] font-semibold text-ink">{title}</h3> : null}
+            {title ? <h3 className="text-[0.95rem] font-semibold text-ink">{titleCase(title)}</h3> : null}
             {description ? <p className="mt-0.5 text-[0.76rem] text-mist">{description}</p> : null}
           </div>
           {actions ? <div className="flex flex-wrap items-center gap-2">{actions}</div> : null}
@@ -139,7 +139,7 @@ export function ChipTabs({ tabs, value, onChange, className = "" }) {
                 : "border-line bg-white text-mist hover:border-violet-200 hover:text-ink"
             )}
           >
-            {item.label}
+            {titleCase(item.label)}
           </button>
         );
       })}
@@ -155,7 +155,7 @@ export function DataTable({ columns, rows, loading, error, rowKey, emptyMessage 
           <tr>
             {columns.map((column) => (
               <th key={column.key} className={column.className} style={column.width ? { width: column.width } : undefined}>
-                {column.label}
+                {titleCase(column.label)}
               </th>
             ))}
           </tr>
@@ -246,7 +246,7 @@ export function Modal({ open, onClose, title, description, children, footer, wid
           >
             <div className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-line bg-white/95 px-5 py-4 backdrop-blur">
               <div>
-                <h3 className="text-[1rem] font-semibold text-ink">{title}</h3>
+                <h3 className="text-[1rem] font-semibold text-ink">{titleCase(title)}</h3>
                 {description ? <p className="mt-0.5 text-[0.76rem] text-mist">{description}</p> : null}
               </div>
               <button
@@ -270,7 +270,7 @@ export function Modal({ open, onClose, title, description, children, footer, wid
 export function FormField({ label, hint, error, children, className = "" }) {
   return (
     <label className={cn("block", className)}>
-      <span className="label">{label}</span>
+      <span className="label">{titleCase(label)}</span>
       {children}
       {error ? <span className="mt-1 block text-[0.7rem] text-rose-600">{error}</span> : null}
       {hint && !error ? <span className="mt-1 block text-[0.7rem] text-mist">{hint}</span> : null}
@@ -282,7 +282,7 @@ export function Toggle({ checked, onChange, label, description }) {
   return (
     <button type="button" onClick={() => onChange(!checked)} className="flex w-full items-center justify-between gap-4 rounded-xl border border-line bg-white px-3.5 py-3 text-left transition hover:border-violet-200">
       <span>
-        <span className="block text-[0.82rem] font-medium text-ink">{label}</span>
+        <span className="block text-[0.82rem] font-medium text-ink">{titleCase(label)}</span>
         {description ? <span className="mt-0.5 block text-[0.72rem] text-mist">{description}</span> : null}
       </span>
       <span className={cn("relative h-6 w-11 shrink-0 rounded-full transition", checked ? "bg-gradient-to-r from-violet-600 to-blue-600" : "bg-line")}>
