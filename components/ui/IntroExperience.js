@@ -3,10 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import { GraduationCap, School, Sparkles } from "lucide-react";
 
-const OPEN_MS = 5800;
-const DONE_MS = 7050;
+const OPEN_MS = 7400;
+const DONE_MS = 8650;
 
-const INTRO_NAMES = ["Maheen Abrar", "Esha Shahid", "Fiza Fatima"];
+const INTRO_NAMES = ["Maheen Abrar", "Alina Ahmed", "Fiza Fatima", "Esha Shahid"];
 
 export default function IntroExperience() {
   const [state, setState] = useState("intro");
